@@ -85,9 +85,9 @@ body.dragging [data-drop]{border-style:dashed}body.dragging [data-drop].dhot{bor
 .party.dhotp{box-shadow:inset 0 0 0 1px rgba(12,210,157,.35)}
 
 .dghost{transition:box-shadow .26s cubic-bezier(.22,1,.36,1),opacity .15s!important}
-.hfold{margin-top:12px}.hfoldhead{display:flex;align-items:center;gap:6px;cursor:default;padding:2px 0}.hfoldhead .hchev{transition:transform .3s cubic-bezier(.2,.8,.2,1);opacity:.6}
+.hfold{margin-top:12px}.hfoldhead{display:inline-flex;width:fit-content;max-width:100%;align-items:center;gap:6px;cursor:default;padding:2px 0}.hfoldhead .hchev{transition:transform .3s cubic-bezier(.2,.8,.2,1);opacity:.6}
 .hfoldbody{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .4s cubic-bezier(.2,.8,.2,1),opacity .25s}.hfoldbody>div{min-height:0;overflow:hidden}
-.hfold:hover .hfoldbody,.hfold:focus-within .hfoldbody{grid-template-rows:1fr;opacity:1}.hfold:hover .hchev,.hfold:focus-within .hchev{transform:rotate(180deg)}
+.hfoldhead:hover+.hfoldbody,.hfold:focus-within .hfoldbody{grid-template-rows:1fr;opacity:1}.hfoldhead:hover .hchev,.hfold:focus-within .hchev{transform:rotate(180deg)}
 .hfoldbody>div>:first-child{margin-top:8px}
 .laterhead{display:flex;align-items:center;gap:8px;width:100%;border:0;background:none!important;padding:0;text-align:left;color:var(--faint);cursor:pointer}.laterhead:hover{color:var(--dim)}.laterhead .hchev{margin-left:auto;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
 .later.shut .laterhead .hchev{transform:rotate(-90deg)}
@@ -272,7 +272,7 @@ dialog{width:calc(100vw - 24px)!important;max-width:none!important;margin:5vh au
 </style>
 <div class="tip" id="tip" role="tooltip"><b id="tipN"></b><span id="tipT"></span></div>
 <dialog id="dlg"></dialog>
-<script>window.__SNAPSHOT={"groups":[{"id":"gmxdjyb8j3200","name":"Jolie Gang","color":"#f6c453"},{"id":"gmxdk03wz7406","name":"Halsdrian Friends","color":"#60a5fa"},{"id":"gmxdk27364834","name":"Stogga and Friends","color":"#f472b6"},{"id":"gmxdk2so24262","name":"Forever Solo Heros","color":"#84cc16"},{"id":"gmxdki7v8839","name":"Dönerbox Friends","color":"#f87171"},{"id":"gmxdktpvg3155","name":"Patrick Gang","color":"#22d3ee"},{"id":"gmxdkxdp05270","name":"Jan Spayser Gang","color":"#c084fc"},{"id":"gmxdl4duy3782","name":"Bibi´s TBC Raid Guild","color":"#fb923c"}],"assign":{"Acil_Bloodforge":"gmxdjyb8j3200","Arty_Helveticus":"gmxdk03wz7406","Ash_Vipe":"wuppis","Belzoras_Effzeh":"gmxdl4duy3782","Bluntbert_Bongrip_":"gmxdk2so24262","D_nerbox_Mitalles":"gmxdk2so24262","Dorf_Krug":"wuppis","Edward_Helveticus":"gmxdk03wz7406","Erkan_Nix":"gmxdk2so24262","Foxxy_Love":"gmxdl4duy3782","Fritten_Flo":null,"Garlokh_Hexfang":"gmxdjyb8j3200","Greatest_Chaos":"wuppis","Hadus_Magus":"gmxdk2so24262","Hu_Lit":"wuppis","Hulk_Nasenorcarzt":"gmxdk03wz7406","Ichputz_Hiernur":"gmxdk2so24262","Jekkts_Auron":"gmxdk2so24262","Kadaver_Gehorsam":"gmxdk2so24262","Mugii_Helveticus":"gmxdk03wz7406","Nmzs_Forever":"gmxdk2so24262","Nonplus_Ultra":"gmxdk2so24262","Nugrim_Faulbein":"gmxdl4duy3782","Pango_Lichts_nde":"gmxdk27364834","Papa_Benedict":"gmxdk2so24262","Prinz_Caliban":"gmxdk2so24262","Rai_Chuu":"wuppis","Ro_Sin":"gmxdk03wz7406","Rob_Stein":"gmxdk2so24262","Rollstuhl_Rolf":"gmxdk03wz7406","Skarrz_XI":"gmxdk2so24262","Spayser_Kek":"wuppis","Speedrich_Nietzsche":"wuppis","Stephaos_Chaos":"gmxdk2so24262","Stogga_Grimgor":"gmxdk27364834","Talisa_Bloodforge":"gmxdjyb8j3200","Tina_Grinder":"gmxdk2so24262","Totale_Schrandale":"wuppis","Tsukuyomi_Himuro":"wuppis","Uroboomer_Uroboro":"gmxdk2so24262","Vich_Dethrall":"wuppis","Zul_Mara":"gmxdk2so24262","xmxdk6tst":"gmxdk2so24262","xmxfv0d6o":"gmxdk2so24262"},"via":{"Ash_Vipe":"Hu_Lit","Dorf_Krug":"Spayser_Kek","Erkan_Nix":"Papa_Benedict","Greatest_Chaos":"Ken_Carson","Hu_Lit":"Speedrich_Nietzsche","Rai_Chuu":"Spayser_Kek","Totale_Schrandale":"Shan_Kro","Tsukuyomi_Himuro":"Speedrich_Nietzsche","Uroboomer_Uroboro":"D_nerbox_Mitalles","Vich_Dethrall":"Yung_Carti","xmxfv0d6o":"xmxdk6tst"},"names":{"tbc":"TBC Solo Heros"},"added":[{"id":"xmxdk6tst","char":"Prog Ironhoof","name":""},{"id":"xmxfv0d6o","char":"Prorage Ironfist","name":""},{"id":"xoxm01arend","char":"Arendas Lightseeker","name":""},{"id":"xoxm02ares","char":"Ares Chrono","name":""},{"id":"xoxm03dalan","char":"Dalandria Nightslayer","name":""},{"id":"xoxm04detle","char":"Detlef Schmidt","name":""},{"id":"xoxm05schom","char":"Schoko Milch","name":""}],"removed":["Neoqtp_Forever","Zizou_Forever","Ad_Nihil","Ad_Sacram","Vich_Valhein","G_nter_Grausam","Schmieriger_L_m_","Bull_F_nger"],"later":["Ochy_Bala","Tabaluga_Lovemaker","Ez_Nostress","Pepo_derschurke","Reiner_Abfall","Fritten_Flo","Blech_Bube","Resi_Bierschlegel","Schoko_Dr_se","Schokomilch_Muh"],"inactive":["Smox_Light","Purge_Kamui","Ochy_Bala","Kyroue_Gravesong","Ad_Noctem","Knilch_Kleckerer","Tiefk_hlpiza_Fun_","Smox_Industrie","Imu_Neron_","Barking_Dog","Deathline_Forever","Sauron_Sativa","Androk_Kushkopf"],"cls":{"xmxfv0d6o":"Krieger","xoxm01arend":"Paladin","xoxm02ares":"Magier","xoxm03dalan":"Schurke","xoxm04detle":"Hexenmeister","xoxm05schom":"Priester"},"role":{"D_nerbox_Mitalles":"Tank","Ichputz_Hiernur":"DPS","xmxdk6tst":"Tank","xmxfv0d6o":"DPS","Arty_Helveticus":"Tank","Auf_Rezept":"Tank","Rob_Stein":"Tank","Bibi_Hazeberg":"Heiler","Pango_Lichts_nde":"Heiler","Spayser_Kek":"Heiler","Greatest_Chaos":"DPS","Hu_Lit":"DPS","Rai_Chuu":"DPS","Dorf_Krug":"DPS","Smexz_Xd":"DPS","Edward_Helveticus":"DPS","Palmdale_Purp":"DPS","Stephaos_Chaos":"DPS","Foxxy_Love":"DPS","Ken_Carson":"DPS","Nmzs_Forever":"DPS","Stogga_Grimgor":"DPS","Yung_Carti":"DPS","Nonplus_Ultra":"DPS","Papa_Benedict":"DPS","Speedrich_Nietzsche":"DPS","Shan_Kro":"DPS","Shilpa_Paxo":"DPS","Skarrz_XI":"DPS","Purge_Kamui":"DPS","xoxm01arend":"DPS","xoxm02ares":"DPS","xoxm03dalan":"DPS","xoxm04detle":"DPS","Erstma_Enerochen":"DPS","Fritten_Flo":"Tank","Garlokh_Hexfang":"DPS","Hulk_Nasenorcarzt":"Heiler","Schoko_Dr_se":"DPS","Knilch_Kleckerer":"DPS","Mugii_Helveticus":"DPS","Olum_D_belgr_n":"DPS","Rollstuhl_Rolf":"Heiler","Schokomilch_Muh":"Tank","Sir_Ottalot":"DPS","Two_Days":"DPS","Tsukuyomi_Himuro":"DPS","Zul_Mara":"DPS","Suk_Sug":"DPS","xoxm05schom":"DPS"},"raid":{"size":"4x10","mix":4,"tier":{"emmerich":"bevorzugt","gmxdjyb8j3200":"strikt","tbc":"egal","wuppis":"bevorzugt"},"lead":{}},"pos":{"tree":{"off":[-18,-41]}}};window.__SNAPDATE="9.12.2026, 12:37 Uhr";</script><script>
+<script>window.__SNAPSHOT={"groups":[{"id":"gmxdjyb8j3200","name":"Jolie Gang","color":"#f6c453"},{"id":"gmxdk03wz7406","name":"Halsdrian Friends","color":"#60a5fa"},{"id":"gmxdk27364834","name":"Stogga and Friends","color":"#f472b6"},{"id":"gmxdk2so24262","name":"Forever Solo Heros","color":"#84cc16"},{"id":"gmxdki7v8839","name":"Dönerbox Friends","color":"#f87171"},{"id":"gmxdktpvg3155","name":"Patrick Gang","color":"#22d3ee"},{"id":"gmxdkxdp05270","name":"Jan Spayser Gang","color":"#c084fc"},{"id":"gmxdl4duy3782","name":"Bibi´s TBC Raid Guild","color":"#fb923c"}],"assign":{"Acil_Bloodforge":"gmxdjyb8j3200","Arty_Helveticus":"gmxdk03wz7406","Ash_Vipe":"wuppis","Belzoras_Effzeh":"gmxdl4duy3782","Bluntbert_Bongrip_":"gmxdk2so24262","D_nerbox_Mitalles":"gmxdk2so24262","Dorf_Krug":"wuppis","Edward_Helveticus":"gmxdk03wz7406","Erkan_Nix":"gmxdk2so24262","Foxxy_Love":"gmxdl4duy3782","Fritten_Flo":null,"Garlokh_Hexfang":"gmxdjyb8j3200","Greatest_Chaos":"wuppis","Hadus_Magus":"gmxdk2so24262","Hu_Lit":"wuppis","Hulk_Nasenorcarzt":"gmxdk03wz7406","Ichputz_Hiernur":"gmxdk2so24262","Jekkts_Auron":"gmxdk2so24262","Kadaver_Gehorsam":"gmxdk2so24262","Mugii_Helveticus":"gmxdk03wz7406","Nmzs_Forever":"gmxdk2so24262","Nonplus_Ultra":"gmxdk2so24262","Nugrim_Faulbein":"gmxdl4duy3782","Pango_Lichts_nde":"gmxdk27364834","Papa_Benedict":"gmxdk2so24262","Prinz_Caliban":"gmxdk2so24262","Rai_Chuu":"wuppis","Ro_Sin":"gmxdk03wz7406","Rob_Stein":"gmxdk2so24262","Rollstuhl_Rolf":"gmxdk03wz7406","Skarrz_XI":"gmxdk2so24262","Spayser_Kek":"wuppis","Speedrich_Nietzsche":"wuppis","Stephaos_Chaos":"gmxdk2so24262","Stogga_Grimgor":"gmxdk27364834","Talisa_Bloodforge":"gmxdjyb8j3200","Tina_Grinder":"gmxdk2so24262","Totale_Schrandale":"wuppis","Tsukuyomi_Himuro":"wuppis","Uroboomer_Uroboro":"gmxdk2so24262","Vich_Dethrall":"wuppis","Zul_Mara":"gmxdk2so24262","xmxdk6tst":"gmxdk2so24262","xmxfv0d6o":"gmxdk2so24262"},"via":{"Ash_Vipe":"Hu_Lit","Dorf_Krug":"Spayser_Kek","Erkan_Nix":"Papa_Benedict","Greatest_Chaos":"Ken_Carson","Hu_Lit":"Speedrich_Nietzsche","Rai_Chuu":"Spayser_Kek","Totale_Schrandale":"Shan_Kro","Tsukuyomi_Himuro":"Speedrich_Nietzsche","Uroboomer_Uroboro":"D_nerbox_Mitalles","Vich_Dethrall":"Yung_Carti","xmxfv0d6o":"xmxdk6tst"},"names":{"tbc":"TBC Solo Heros"},"added":[{"id":"xmxdk6tst","char":"Prog Ironhoof","name":""},{"id":"xmxfv0d6o","char":"Prorage Ironfist","name":""},{"id":"xoxm01arend","char":"Arendas Lightseeker","name":""},{"id":"xoxm02ares","char":"Ares Chrono","name":""},{"id":"xoxm03dalan","char":"Dalandria Nightslayer","name":""},{"id":"xoxm04detle","char":"Detlef Schmidt","name":""},{"id":"xoxm05schom","char":"Schoko Milch","name":""}],"removed":["Neoqtp_Forever","Zizou_Forever","Ad_Nihil","Ad_Sacram","Vich_Valhein","G_nter_Grausam","Schmieriger_L_m_","Bull_F_nger"],"later":["Ochy_Bala","Tabaluga_Lovemaker","Ez_Nostress","Pepo_derschurke","Reiner_Abfall","Fritten_Flo","Blech_Bube","Resi_Bierschlegel","Schoko_Dr_se","Schokomilch_Muh"],"inactive":["Smox_Light","Purge_Kamui","Ochy_Bala","Kyroue_Gravesong","Ad_Noctem","Knilch_Kleckerer","Tiefk_hlpiza_Fun_","Smox_Industrie","Imu_Neron_","Barking_Dog","Deathline_Forever","Sauron_Sativa","Androk_Kushkopf"],"cls":{"xmxfv0d6o":"Krieger","xoxm01arend":"Paladin","xoxm02ares":"Magier","xoxm03dalan":"Schurke","xoxm04detle":"Hexenmeister","xoxm05schom":"Priester"},"role":{"Arty_Helveticus":"Tank","Auf_Rezept":"Tank","Bibi_Hazeberg":"Heiler","D_nerbox_Mitalles":"Tank","Dorf_Krug":"DPS","Edward_Helveticus":"DPS","Erstma_Enerochen":"DPS","Foxxy_Love":"DPS","Fritten_Flo":"Tank","Garlokh_Hexfang":"DPS","Greatest_Chaos":"DPS","Hu_Lit":"DPS","Hulk_Nasenorcarzt":"Heiler","Ichputz_Hiernur":"DPS","Ken_Carson":"DPS","Knilch_Kleckerer":"DPS","Mugii_Helveticus":"DPS","Nmzs_Forever":"DPS","Nonplus_Ultra":"DPS","Olum_D_belgr_n":"DPS","Palmdale_Purp":"DPS","Pango_Lichts_nde":"Heiler","Papa_Benedict":"DPS","Purge_Kamui":"DPS","Rai_Chuu":"DPS","Rob_Stein":"Tank","Rollstuhl_Rolf":"Heiler","Schoko_Dr_se":"DPS","Schokomilch_Muh":"Tank","Shan_Kro":"DPS","Shilpa_Paxo":"DPS","Sir_Ottalot":"DPS","Skarrz_XI":"DPS","Smexz_Xd":"DPS","Spayser_Kek":"Heiler","Speedrich_Nietzsche":"DPS","Stephaos_Chaos":"DPS","Stogga_Grimgor":"DPS","Suk_Sug":"DPS","Tsukuyomi_Himuro":"DPS","Two_Days":"DPS","Yung_Carti":"DPS","Zul_Mara":"DPS","xmxdk6tst":"Tank","xmxfv0d6o":"DPS","xoxm01arend":"DPS","xoxm02ares":"DPS","xoxm03dalan":"DPS","xoxm04detle":"DPS","xoxm05schom":"DPS"},"ok60":{"Arty_Helveticus":true,"Auf_Rezept":true,"Bibi_Hazeberg":true,"D_nerbox_Mitalles":true,"Dorf_Krug":true,"Edward_Helveticus":true,"Foxxy_Love":true,"Greatest_Chaos":true,"Hu_Lit":true,"Ichputz_Hiernur":true,"Ken_Carson":true,"Nmzs_Forever":true,"Nonplus_Ultra":true,"Palmdale_Purp":true,"Pango_Lichts_nde":true,"Papa_Benedict":true,"Rai_Chuu":true,"Rob_Stein":true,"Shan_Kro":true,"Shilpa_Paxo":true,"Skarrz_XI":true,"Smexz_Xd":true,"Spayser_Kek":true,"Speedrich_Nietzsche":true,"Stephaos_Chaos":true,"Stogga_Grimgor":true,"Yung_Carti":true,"xmxdk6tst":true,"xmxfv0d6o":true,"xoxm01arend":true,"xoxm02ares":true,"xoxm03dalan":true,"xoxm04detle":true},"raidSignup":{"ids":[],"label":""},"raid":{"size":"4x10","mix":4,"tier":{"emmerich":"bevorzugt","gmxdjyb8j3200":"strikt","tbc":"egal","wuppis":"bevorzugt"},"lead":{}},"pos":{"tree":{"off":[-18,-41]}}};window.__SNAPDATE="9.12.2026, 13:47 Uhr";</script><script>
 const SRC=document.documentElement.outerHTML;
 const RAW={
 emmerich:`Bibi Hazeberg|;Sir Ottalot|;Palmdale Purp|;Smexz Xd|;Shilpa Paxo|;Purple Derk|;Olum Dübelgrün|;Auf Rezept|`,
@@ -299,6 +299,8 @@ const CLS={};for(const [n,c,list] of CLASSES)for(const x of list.split(';'))CLS[
 const ROLES=[['Tank','🛡'],['Heiler','✚'],['DPS','⚔']];
 const clsOf=m=>{const o=S.cls&&S.cls[m.id],c=o&&CLASSES.find(x=>x[0]===o);return c?{n:c[0],c:c[1]}:CLS[m.char.toLowerCase()]};
 const roleOf=m=>S.role&&S.role[m.id];
+const ok60=m=>!!(S.ok60&&S.ok60[m.id]);
+const inSignup=m=>!S.raidSignup||!S.raidSignup.ids||!S.raidSignup.ids.length||S.raidSignup.ids.includes(m.id);
 const roleTxt=m=>{const r=ROLES.find(x=>x[0]===roleOf(m));return r?r[1]+' '+r[0]:''};
 const fc=m=>clsOf(m)?{fill:clsOf(m).c}:{};
 const HINTS=window.__SNAPSHOT?{}:{
@@ -311,7 +313,7 @@ const BASE=[{id:'wuppis',name:'Wuppi´s',color:'#ff7a45'},{id:'emmerich',name:'E
 const COLORS=['#f6c453','#60a5fa','#f472b6','#84cc16','#f87171','#22d3ee','#c084fc','#fb923c','#34d399','#e2e8f0'];
 const SOLO={id:'solo',name:'Keine Freundesgruppe',color:'#77777f'};
 
-let S={groups:[],assign:{},via:{},names:{},added:[],removed:[],later:[],inactive:[],pos:{},cls:{},role:{},raid:{size:'2x20',mix:2,tier:{},lead:{}}};
+let S={groups:[],assign:{},via:{},names:{},added:[],removed:[],later:[],inactive:[],pos:{},cls:{},role:{},ok60:{},raidSignup:{ids:[],label:''},raid:{size:'2x20',mix:2,tier:{},lead:{}}};
 let view='sort',restOpen=true,roleOpen=false,history=[],ready=false,dbDoc=null,dirty=false,writing=false;
 const $=id=>document.getElementById(id);
 function h(tag,attrs,...kids){const e=document.createElement(tag);for(const [k,v] of Object.entries(attrs||{})){if(k.startsWith('on'))e[k]=v;else if(k==='style')e.style.cssText=v;else if(v!==false&&v!=null)e.setAttribute(k,v===true?'':v)}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c);return e}
@@ -353,6 +355,8 @@ later:(Array.isArray(d.later)?d.later:[]).filter(i=>typeof i==='string'),
 inactive:(Array.isArray(d.inactive)?d.inactive:[]).filter(i=>typeof i==='string'),
 cls:(()=>{const r={},ns=CLASSES.map(c=>c[0]);for(const [k,v] of Object.entries(o(d.cls)))if(ns.includes(v))r[k]=v;return r})(),
 role:(()=>{const r={};for(const [k,v] of Object.entries(o(d.role)))if(['Tank','Heiler','DPS'].includes(v))r[k]=v;return r})(),
+ok60:(()=>{const r={};for(const [k,v] of Object.entries(o(d.ok60)))if(v===true)r[k]=true;return r})(),
+raidSignup:(()=>{const r=o(d.raidSignup);return {ids:(Array.isArray(r.ids)?r.ids:[]).filter(i=>typeof i==='string'),label:typeof r.label==='string'?r.label:''}})(),
 raid:(()=>{const r=o(d.raid),tier={},lead={};for(const [k,v] of Object.entries(o(r.tier)))if(['egal','bevorzugt','strikt'].includes(v))tier[k]=v;for(const [k,v] of Object.entries(o(r.lead)))if(['40','2x20','4x10'].includes(k)&&Array.isArray(v))lead[k]=v.slice(0,4).map(p=>Array.isArray(p)?[0,1].map(j=>typeof p[j]==='string'?p[j]:null):[null,null]);return {size:['40','2x20','4x10'].includes(r.size)?r.size:'2x20',mix:Number.isInteger(r.mix)&&r.mix>=0&&r.mix<=4?r.mix:2,tier,lead}})(),
 pos:(()=>{const r={};for(const [l,v] of Object.entries(o(d.pos)))if(['tree','galaxy','wheel','blocks'].includes(l)){r[l]={};for(const [g,p] of Object.entries(o(v)))if(Array.isArray(p)&&p.length===2&&p.every(Number.isFinite))r[l][g]=[+p[0],+p[1]]}return r})()}}
 const status=t=>$('status').textContent=t;
@@ -747,7 +751,7 @@ function quiet(fn){if(!ready)return;history.push(JSON.stringify(S));if(history.l
 
 function generateRaid(){
 const size=RS().size,cfg=RAIDCFG[size],mix=RS().mix,leads=RS().lead[size]||[];
-const pool=M.filter(m=>!isOff(m.id));
+const pool=M.filter(m=>!isOff(m.id)&&ok60(m)&&inSignup(m));
 const pin={};leads.slice(0,cfg.n).forEach((p,i)=>(p||[]).forEach(id=>{if(id&&byId[id]&&!isOff(id)&&!(id in pin))pin[id]=i}));
 let ok=pool.filter(m=>rRole(m)||m.id in pin);
 const nore=pool.filter(m=>!rRole(m)&&!(m.id in pin)).map(m=>m.id);
@@ -812,9 +816,9 @@ return P.map(p=>p.sort((a,b)=>ord(a)-ord(b)).map(m=>m.id))}
 const partyLabel=ids=>{const ms=ids.map(i=>byId[i]).filter(Boolean);if(ms.some(m=>rRole(m)==='Tank'))return 'Tanks';const mel=ms.filter(isMelee).length,cas=ms.filter(isCaster).length;return mel>cas&&mel>=2?'Melee':cas>=2?'Caster':'Gemischt'};
 function buffCheck(r){const ms=r.members.map(i=>byId[i]).filter(Boolean),P=r.parties.map(p=>p.map(i=>byId[i]).filter(Boolean)),has=c=>ms.some(m=>cN(m)===c),cnt=c=>ms.filter(m=>cN(m)===c).length;
 const sham=m=>cN(m)==='Schamane';
-return [['Kriegerruf',has('Krieger')],['Trueshot-Aura',has('Jäger')],['Druiden-Aura',ms.some(m=>cN(m)==='Druide'&&rRole(m)!=='Heiler')],['Gabe der Wildnis',has('Druide')],['Arkane Brillanz',has('Magier')],['Gebet der Ausdauer',has('Priester')],['Beschwören',has('Hexenmeister')],
-['Windfury bei Melee',P.some(p=>p.some(sham)&&p.filter(isMelee).length>=2)],['Manaquelle bei Castern',P.some(p=>p.some(sham)&&p.filter(isCaster).length>=2)],['Paladin-Aura bei Tanks',P.some(p=>p.some(m=>rRole(m)==='Tank')&&p.some(m=>cN(m)==='Paladin'))],
-['Könige',cnt('Paladin')>=1],['Macht',cnt('Paladin')>=2],['Weisheit',cnt('Paladin')>=3]]}
+return [['Battle Shout',has('Krieger')],['Trueshot Aura',has('Jäger')],['Leader of the Pack',ms.some(m=>cN(m)==='Druide'&&rRole(m)!=='Heiler')],['Gift of the Wild',has('Druide')],['Arcane Brilliance',has('Magier')],['Prayer of Fortitude',has('Priester')],['Warlock Summons',has('Hexenmeister')],
+['Windfury Totem (Melee)',P.some(p=>p.some(sham)&&p.filter(isMelee).length>=2)],['Mana Spring Totem (Caster)',P.some(p=>p.some(sham)&&p.filter(isCaster).length>=2)],['Paladin Aura (Tanks)',P.some(p=>p.some(m=>rRole(m)==='Tank')&&p.some(m=>cN(m)==='Paladin'))],
+['Blessing of Kings',cnt('Paladin')>=1],['Blessing of Might',cnt('Paladin')>=2],['Blessing of Wisdom',cnt('Paladin')>=3]]}
 function raidText(res){const cfg=RAIDCFG[res.size],n=id=>byId[id]?byId[id].char:'?';const out=[];
 res.raids.forEach((r,i)=>{out.push('**'+cfg.name+' '+(i+1)+'** – '+cfg.inst+(res.size==='4x10'?' (aus 20er-Hälfte '+(i<2?1:2)+')':''));
 if(r.lead||r.co)out.push('Leitung: '+(r.lead?n(r.lead):'–')+(r.co?' · Co: '+n(r.co):''));
@@ -823,6 +827,56 @@ if(res.bench.length)out.push('Ersatzbank: '+res.bench.map(n).join(', '));return 
 function copyRaid(res){const t=raidText(res);const done=()=>{const b=document.querySelector('.copyok');if(b){b.textContent='✓ Kopiert';setTimeout(()=>b.textContent='Als Liste kopieren',1600)}};
 const fallback=()=>{const ta=h('textarea',{readonly:true});ta.value=t;openDlg(h('b',{},'Raid als Liste'),h('p',{class:'mono'},'Markieren und kopieren (Strg+C):'),ta,h('div',{class:'row'},h('button',{onclick:()=>dlg.close()},'Fertig')));setTimeout(()=>ta.select(),50)};
 try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}}
+
+/* OXM-Anmeldeliste einlesen: Text aus der Sign-up-Spalte eines OXM-Raids einfügen,
+   gegen die bekannten Member (M) abgleichen, Ergebnis als S.raidSignup.ids speichern. */
+const SIGNUP_INCLUDE=/^(TANK|HEALER|PHYSICAL DPS|RANGED DPS|MELEE DPS|RANGED|BENCH|TENTATIVE|LATE|EARLY|DRUID|HUNTER|MAGE|PALADIN|PRIEST|ROGUE|SHAMAN|WARLOCK|WARRIOR)(\s*\(\d+\))?$/i;
+const SIGNUP_EXCLUDE=/^(ABSENT|WITHDRAWN|WITHDRAW|DECLINED)(\s*\(\d+\))?$/i;
+const SIGNUP_SKIP=new Set(['atn','os','·','-','–','roll','save note','missing sign-ups','signed up','add a note','withdraw','late','early','absent','hide rostered','sign-ups sent','announce','invite','mrt','assignments','settings']);
+const normFrag=s=>{s=(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'');return s.toLowerCase().replace(/[^a-z0-9]/g,'')};
+function parseOxmSignup(text){
+const lines=String(text||'').split('\n').map(l=>l.trim()).filter(l=>l&&!/^[\s⠀]*$/.test(l));
+let mode=null;const frags=[];// mode: 'in' (count towards signed up) | 'out' (absent/withdrawn, ignored) | null (before first header)
+for(let raw of lines){
+if(SIGNUP_INCLUDE.test(raw)){mode='in';continue}
+if(SIGNUP_EXCLUDE.test(raw)){mode='out';continue}
+if(mode!=='in')continue;
+// Discord-Anmelder-Format: "12 Charname | Echtname" oder "12 Charname -Spitzname" – Reihenfolge-Nummer und alles ab | oder " -" abschneiden
+raw=raw.replace(/^\d+\s+/,'').split('|')[0].split(/\s-(?=\S)/)[0].replace(/\[[^\]]*\]/g,'').trim();
+if(!raw)continue;
+if(/^\d+$/.test(raw))continue;
+if(/^\d{1,2}:\d{2}$/.test(raw))continue;
+if(raw.startsWith('@'))continue;
+if(SIGNUP_SKIP.has(raw.toLowerCase()))continue;
+if(/^[A-Z][A-Za-zÀ-ÿ ]{0,3}$/.test(raw)&&raw.length<=4&&raw===raw.toUpperCase())continue;
+frags.push(raw)}
+const cand=M.filter(m=>!isOff(m.id));
+const byFirst={};for(const m of cand){const fw=normFrag(m.char.split(' ')[0]);(byFirst[fw]=byFirst[fw]||[]).push(m)}
+const matched=[],ambiguous=[],unmatched=[];const seen=new Set();
+for(const frag of frags){const nf=normFrag(frag);if(!nf||seen.has(nf))continue;seen.add(nf);
+let list=byFirst[nf];
+if(!list||!list.length)list=cand.filter(m=>normFrag(m.char).startsWith(nf)||(normFrag(m.char.split(' ')[0]).length>=4&&nf.startsWith(normFrag(m.char.split(' ')[0]))));
+if(!list||!list.length){unmatched.push(frag);continue}
+if(list.length===1){matched.push({frag,id:list[0].id});continue}
+ambiguous.push({frag,cands:list.map(m=>m.id)})}
+return {matched,ambiguous,unmatched}}
+function openSignupDlg(){
+const ta=h('textarea',{rows:10,style:'width:100%;font:12px/1.4 ui-monospace,monospace',placeholder:'Hier den Text aus der Anmeldungs-Spalte des OXM-Raids einfügen (Tank/Healer/Physical DPS/Ranged DPS/Bench/Tentative/…)'});
+const out=h('div',{style:'margin-top:10px'});
+const applyBtn=h('button',{style:'border-color:var(--acc)',disabled:true},'Übernehmen');
+let result=null,resolved={};
+const allSorted=M.filter(m=>!isOff(m.id)).sort((a,b)=>a.char.localeCompare(b.char,'de'));
+const review=()=>{const picker=(frag,cands)=>h('div',{class:'row',style:'gap:6px;align-items:center'},h('span',{class:'mono'},frag+' →'),h('select',{onchange:e=>{resolved[frag]=e.target.value||null}},h('option',{value:''},'ignorieren'),cands.map(m=>h('option',{value:m.id},m.char))));
+out.replaceChildren(
+h('div',{class:'mono'},result.matched.length+' eindeutig erkannt'+(result.ambiguous.length?' · '+result.ambiguous.length+' mehrdeutig':'')+(result.unmatched.length?' · '+result.unmatched.length+' nicht gefunden':'')),
+result.matched.length?h('div',{class:'chips',style:'margin-top:6px'},result.matched.map(x=>h('span',{class:'bchip ok'},byId[x.id]?byId[x.id].char:x.frag))):null,
+result.ambiguous.length?h('div',{style:'margin-top:8px'},h('div',{class:'mono',style:'color:#f6c453'},'bitte zuordnen (mehrdeutig):'),result.ambiguous.map(a=>picker(a.frag,a.cands.map(id=>byId[id]).filter(Boolean)))):null,
+result.unmatched.length?h('div',{style:'margin-top:8px'},h('div',{class:'mono',style:'color:var(--dim)'},'nicht automatisch gefunden – bei Bedarf manuell zuordnen:'),result.unmatched.map(f=>picker(f,allSorted))):null)};
+ta.oninput=()=>{result=parseOxmSignup(ta.value);resolved={};applyBtn.disabled=!result.matched.length&&!result.ambiguous.length&&!result.unmatched.length;if(result.matched.length||result.ambiguous.length||result.unmatched.length)review();else out.replaceChildren()};
+const doApply=()=>{if(!result)return;const ids=result.matched.map(x=>x.id);for(const a of result.ambiguous)if(resolved[a.frag])ids.push(resolved[a.frag]);for(const f of result.unmatched)if(resolved[f])ids.push(resolved[f]);
+change(()=>{S.raidSignup={ids,label:new Date().toLocaleString('de-DE',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}});dlg.close()};
+applyBtn.onclick=doApply;
+openDlg(h('b',{},'Angemeldete für diesen Raid einlesen'),h('p',{class:'mono',style:'color:var(--dim)'},'Kopiere in OXM die Anmeldungs-Spalte (Tank/Healer/Physical DPS/Ranged DPS/…) und füge sie hier ein. Nur gefundene Charaktere werden für die Raid-Generierung berücksichtigt – alle anderen (auch Level-60-OXM-Member) fallen für diesen Lauf raus.'),ta,out,h('div',{class:'row'},h('button',{onclick:()=>dlg.close()},'Abbrechen'),applyBtn));ta.focus()}
 
 
 /* Mono-Donut: Gewichtung und Ergebnis auf einen Blick */
@@ -865,7 +919,10 @@ MOB.addEventListener('change',()=>{MP.init=false;mPlace()});addEventListener('re
 
 function renderRaid(){
 const size=RS().size,gs=groups();
-const pool=M.filter(m=>!isOff(m.id)),nore=pool.filter(m=>!rRole(m)),auto=pool.filter(m=>!roleOf(m)&&rRole(m));
+const pool=M.filter(m=>!isOff(m.id)&&ok60(m)&&inSignup(m)),nore=pool.filter(m=>!rRole(m)),auto=pool.filter(m=>!roleOf(m)&&rRole(m));
+const not60=M.filter(m=>!isOff(m.id)&&!ok60(m)).sort((a,b)=>a.char.localeCompare(b.char,'de'));
+const hasSignup=S.raidSignup&&S.raidSignup.ids&&S.raidSignup.ids.length;
+const droppedBySignup=hasSignup?M.filter(m=>!isOff(m.id)&&ok60(m)&&!inSignup(m)).sort((a,b)=>a.char.localeCompare(b.char,'de')):[];
 const opts=[...pool].sort((a,b)=>a.char.localeCompare(b.char,'de'));
 const leadBox=h('div',{});
 const fillLeads=()=>{const s=RS().size,c=RAIDCFG[s],cur=RS().lead[s]||[];
@@ -891,9 +948,13 @@ h('div',{class:'rtop'},
 h('div',{},h('div',{class:'mono'},'raid-aufbau'),springSeg(SIZES,size,v=>{quiet(()=>{RS().size=v});fillLeads();showRes();updBadge()})),
 h('div',{},h('div',{class:'mono'},'freunde ↔ perfekte aufstellung'),h('div',{style:'margin-top:6px'},dotLevel(RS().mix,v=>quiet(()=>{RS().mix=v})))),chartBox),
 h('div',{class:'raidact'},sparkBtn('Raid generieren',{onclick:()=>{generateRaid();showRes()}}),copyBtn,fbtn,
+h('button',{type:'button',class:hasSignup?'on':'',onclick:openSignupDlg},'Anmeldungen einlesen'),
+hasSignup?h('button',{type:'button',title:'Anmeldefilter entfernen',onclick:()=>change(()=>{S.raidSignup={ids:[],label:''}})},'✕ '+S.raidSignup.label):null,
 h('span',{class:'mono'},(pool.length-nore.length)+' Spieler einplanbar · '+nore.length+' ohne Rolle')),
 fold,
 nore.length?h('details',{class:'norole'},h('summary',{},nore.length+' Spieler ohne Rolle – anklicken und Rolle setzen'),h('div',{class:'chips'},nore.map(m=>h('button',{onclick:()=>ready&&editMember(m.id)},nm(m),clsOf(m)?null:h('span',{class:'mono'},' · Klasse fehlt'))))):null,
+not60.length?h('details',{class:'norole'},h('summary',{},not60.length+' Spieler nicht im Raid-Pool (nicht auf OXM oder nicht Level 60)'),h('div',{class:'chips'},not60.map(m=>h('span',{class:'mono'},nm(m))))):null,
+droppedBySignup.length?h('details',{class:'norole'},h('summary',{},droppedBySignup.length+' Level-60-Member nicht für diesen Raid angemeldet'),h('div',{class:'chips'},droppedBySignup.map(m=>h('span',{class:'mono'},nm(m))))):null,
 auto.length?h('div',{class:'mono',style:'margin-top:8px'},auto.length+' Magier, Hexer, Schurken und Jäger ohne eingetragene Rolle zählen automatisch als DPS.'):null);
 updBadge();
 showRes();
